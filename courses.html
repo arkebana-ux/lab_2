@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Курсы школы программирования «Вектор»: фронтенд, Python, веб-дизайн, аналитика данных.">
+  <title>Курсы — школа «Вектор»</title>
+  <link rel="icon" type="image/svg+xml" href="img/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <div class="progress-bar" data-progress></div>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html">
+        <img src="img/logo.svg" alt="" width="32" height="32">
+        Вектор
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a class="nav__link" href="index.html">Главная</a>
+        <a class="nav__link" href="courses.html" aria-current="page">Курсы</a>
+        <a class="nav__link" href="teachers.html">Преподаватели</a>
+        <a class="nav__link" href="blog.html">Блог</a>
+        <a class="nav__link" href="contacts.html">Контакты</a>
+      </nav>
+      <div class="header__actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Переключить тему" aria-pressed="false">
+          <svg class="theme-toggle__icon theme-toggle__icon--sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4m11.4-11.4 1.4-1.4"/></svg>
+          <svg class="theme-toggle__icon theme-toggle__icon--moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        </button>
+        <a class="btn btn--primary btn--sm" href="contacts.html">Связаться</a>
+        <button class="burger" type="button" data-burger aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" data-mobile-menu>
+    <div class="mobile-menu__top">
+      <a class="logo" href="index.html">
+        <img src="img/logo.svg" alt="" width="32" height="32">
+        Вектор
+      </a>
+      <button class="burger" type="button" data-menu-close aria-label="Закрыть меню">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <nav class="mobile-menu__nav" aria-label="Мобильная навигация">
+      <a href="index.html">Главная</a>
+      <a href="courses.html" aria-current="page">Курсы</a>
+      <a href="teachers.html">Преподаватели</a>
+      <a href="contacts.html">Контакты</a>
+      <a href="blog.html">Блог</a>
+    </nav>
+  </div>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <nav aria-label="Хлебные крошки">
+          <ol class="breadcrumbs">
+            <li><a href="index.html">Главная</a></li>
+            <li aria-current="page">Курсы</li>
+          </ol>
+        </nav>
+        <h1>Курсы</h1>
+        <p>Шесть учебных программ. Подробное описание доступно для курса «Фронтенд-разработчик».</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid grid--3">
+          <article class="card" data-animate>
+            <img class="card__image" src="img/course-frontend-800.webp" alt="Фрагмент кода на экране монитора" width="800" height="450" loading="lazy">
+            <div class="card__body">
+              <span class="badge">Бестселлер</span>
+              <h2 class="card__title" style="margin-top: var(--space-2);"><a href="course.html">Фронтенд-разработчик</a></h2>
+              <p class="card__text">HTML, CSS, JavaScript и React: от первой страницы до портфолио из 5 проектов.</p>
+              <div class="card__meta"><span>9 месяцев</span><span>от 3 900 ₽/мес</span></div>
+            </div>
+          </article>
+          <article class="card" data-animate style="--animate-delay: 100ms">
+            <img class="card__image" src="img/course-python-800.webp" alt="Ноутбук с графиками анализа данных" width="800" height="450" loading="lazy">
+            <div class="card__body">
+              <span class="badge">Новый поток</span>
+              <h2 class="card__title" style="margin-top: var(--space-2);">Python-разработчик</h2>
+              <p class="card__text">Основы языка, работа с данными и бэкенд на Django за 8 месяцев.</p>
+              <div class="card__meta"><span>8 месяцев</span><span>от 3 500 ₽/мес</span></div>
+            </div>
+          </article>
+          <article class="card" data-animate style="--animate-delay: 200ms">
+            <img class="card__image" src="img/course-design-800.webp" alt="Дизайнер работает над макетом интерфейса" width="800" height="450" loading="lazy">
+            <div class="card__body">
+              <span class="badge">С нуля</span>
+              <h2 class="card__title" style="margin-top: var(--space-2);">Веб-дизайнер</h2>
+              <p class="card__text">Композиция, типографика и Figma: проектируйте интерфейсы, которые нравятся.</p>
+              <div class="card__meta"><span>6 месяцев</span><span>от 3 200 ₽/мес</span></div>
+            </div>
+          </article>
+          <article class="card" data-animate>
+            <img class="card__image" src="img/course-data-800.webp" alt="Дашборд с диаграммами на мониторе" width="800" height="450" loading="lazy">
+            <div class="card__body">
+              <span class="badge">Востребовано</span>
+              <h2 class="card__title" style="margin-top: var(--space-2);">Аналитик данных</h2>
+              <p class="card__text">SQL, Python и визуализация: превращайте сырые данные в решения для бизнеса.</p>
+              <div class="card__meta"><span>7 месяцев</span><span>от 3 700 ₽/мес</span></div>
+            </div>
+          </article>
+          <article class="card" data-animate style="--animate-delay: 100ms">
+            <img class="card__image" src="img/course-java-800.webp" alt="Руки программиста на клавиатуре" width="800" height="450" loading="lazy">
+            <div class="card__body">
+              <span class="badge">Глубокая программа</span>
+              <h2 class="card__title" style="margin-top: var(--space-2);">Java-разработчик</h2>
+              <p class="card__text">Java, Spring и микросервисы — путь в корпоративную разработку за 10 месяцев.</p>
+              <div class="card__meta"><span>10 месяцев</span><span>от 4 200 ₽/мес</span></div>
+            </div>
+          </article>
+          <article class="card" data-animate style="--animate-delay: 200ms">
+            <img class="card__image" src="img/course-devops-800.webp" alt="Серверная стойка в дата-центре" width="800" height="450" loading="lazy">
+            <div class="card__body">
+              <span class="badge">Для продвинутых</span>
+              <h2 class="card__title" style="margin-top: var(--space-2);">DevOps-инженер</h2>
+              <p class="card__text">Linux, Docker, Kubernetes и CI/CD — автоматизируйте инфраструктуру.</p>
+              <div class="card__meta"><span>8 месяцев</span><span>от 4 500 ₽/мес</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="cta" data-animate="fade">
+          <h2 class="cta__title">Сомневаетесь в выборе?</h2>
+          <p class="cta__text">Посмотрите пример учебной формы для связи с консультантом.</p>
+          <a class="btn btn--lg" style="background:var(--color-on-button);color:var(--color-button-bg);" href="contacts.html">Открыть форму</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a class="logo" href="index.html" style="margin-bottom: var(--space-4);">
+            <img src="img/logo.svg" alt="" width="32" height="32">
+            Вектор
+          </a>
+          <p style="color: var(--color-text-muted); font-size: var(--fs-sm); max-width: 24rem;">Школа программирования. Учебный проект — все данные вымышлены.</p>
+        </div>
+        <nav aria-label="Навигация в подвале">
+          <h2 class="footer__title">Школа</h2>
+          <ul class="footer__list">
+            <li><a href="courses.html">Курсы</a></li>
+            <li><a href="teachers.html">Преподаватели</a></li>
+            <li><a href="blog.html">Блог</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Программы">
+          <h2 class="footer__title">Программы</h2>
+          <ul class="footer__list">
+            <li><a href="course.html">Фронтенд</a></li>
+            <li><a href="courses.html">Python</a></li>
+            <li><a href="courses.html">Веб-дизайн</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2 class="footer__title">Контакты</h2>
+          <ul class="footer__list">
+            <li><a href="tel:+78000000000">8 800 000-00-00</a></li>
+            <li><a href="mailto:hello@vector.example">hello@vector.example</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 Школа «Вектор». Учебный проект.</span>
+        <span>Сделано в рамках лабораторной работы №2</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/theme.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/scroll.js"></script>
+</body>
+</html>
